@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maria Jose Padilla Cantillo | Passport to Brand Experiences</title>
+<meta name="description" content="Experiential brand marketing portfolio of Maria Jose Padilla Cantillo, The University of Tampa.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700&family=Space+Mono:wght@400;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#FFF9F0;--ink:#1E1B18;--coral:#FF5A36;--cobalt:#1D4ED8;--butter:#FFD166;--pink:#E63980;--mint:#06D6A0;--line:2px solid var(--ink);--shadow:6px 6px 0 var(--ink)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:130px}
+body{background:var(--cream);color:var(--ink);font:400 16px/1.65 'Plus Jakarta Sans',system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3,h4{font-family:'Syne',sans-serif;line-height:1.12}
+h1{font-size:clamp(2rem,6.5vw,4.4rem);font-weight:800}
+h2{font-size:clamp(1.8rem,5vw,3.2rem);font-weight:800;margin:6px 0 24px}
+h3{font-size:1.3rem}
+a{color:inherit}
+.mono,.btn,.tag,.kicker,nav a{font-family:'Space Mono',monospace}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+.tracker{position:sticky;top:0;z-index:20;background:var(--ink);color:var(--cream);padding:8px 16px;display:flex;gap:12px;align-items:center;justify-content:center;flex-wrap:wrap;font:700 .75rem 'Space Mono',monospace}
+.dots{display:flex;gap:6px}
+.dot{width:26px;height:26px;border-radius:50%;border:2px dashed var(--cream);display:grid;place-items:center;color:var(--ink)}
+.dot.on{background:var(--mint);border-style:solid}
+nav{position:sticky;top:52px;z-index:19;width:max-content;max-width:calc(100% - 20px);margin:12px auto;display:flex;overflow-x:auto;background:#fff;border:var(--line);border-radius:99px;box-shadow:3px 3px 0 var(--ink);padding:4px}
+nav a{white-space:nowrap;text-decoration:none;font-size:.72rem;font-weight:700;padding:7px 13px;border-radius:99px}
+nav a:hover,nav a:focus-visible{background:var(--butter)}
+section{padding:70px 0 40px;position:relative}
+.kicker{font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--cobalt)}
+.card{background:#fff;border:var(--line);border-radius:18px;box-shadow:var(--shadow);padding:26px}
+.tilt{transition:transform .2s}
+@media(hover:hover){.tilt:hover{transform:translateY(-4px) rotate(-.5deg)}}
+.btn{display:inline-block;border:var(--line);border-radius:99px;background:#fff;color:var(--ink);padding:11px 18px;font-size:.8rem;font-weight:700;text-decoration:none;cursor:pointer;box-shadow:3px 3px 0 var(--ink)}
+.btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
+.coral{background:var(--coral)}.cobalt{background:var(--cobalt);color:#fff}.butter{background:var(--butter)}.mint{background:var(--mint)}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.tag{display:inline-block;border:var(--line);border-radius:6px;padding:2px 9px;font-size:.7rem;font-weight:700;background:var(--butter);margin:0 6px 6px 0}
+.stamp{margin-top:34px;width:132px;height:132px;border-radius:50%;border:3px dashed var(--ink);background:transparent;color:var(--ink);cursor:pointer;font:700 .72rem/1.4 'Space Mono',monospace;text-transform:uppercase;display:block;margin-left:auto}
+.stamp.on{border:4px double var(--pink);color:#a8185a;transform:rotate(-12deg);animation:thud .4s}
+@keyframes thud{from{transform:scale(1.7) rotate(0);opacity:0}}
+/* hero */
+.hero{padding-top:30px}
+.pass{display:grid;grid-template-columns:1fr 250px;padding:0;overflow:hidden}
+.pass-main{padding:28px}
+.pass-head{background:var(--coral);border-bottom:var(--line);padding:10px 28px;margin:-28px -28px 24px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;font:700 .75rem 'Space Mono',monospace}
+.fields{display:grid;gap:14px;margin:22px 0}
+.fields small{display:block;font:700 .68rem 'Space Mono',monospace;color:var(--cobalt);text-transform:uppercase}
+.fields b{font-size:1rem}
+.stub{border-left:3px dashed var(--ink);background:var(--butter);padding:24px;display:flex;flex-direction:column;gap:16px;justify-content:center;text-align:center}
+.barcode{height:60px;background:repeating-linear-gradient(90deg,var(--ink) 0 2px,transparent 2px 5px,var(--ink) 5px 9px,transparent 9px 11px,var(--ink) 11px 12px,transparent 12px 16px)}
+.pins{display:flex;justify-content:center;gap:24px;font:700 .72rem 'Space Mono',monospace}
+.pins svg{display:block;margin:0 auto 4px}
+.star{position:absolute;right:4%;top:6px;width:64px;animation:spin 14s linear infinite;z-index:2}
+@keyframes spin{to{transform:rotate(360deg)}}
+/* pitch */
+.booth{background:var(--ink);color:var(--cream);border:3px solid var(--pink);box-shadow:0 0 22px var(--pink),inset 0 0 18px rgba(230,57,128,.5)}
+.booth blockquote{font-size:clamp(1.05rem,2.3vw,1.35rem);margin-bottom:24px}
+.time{font:700 2.4rem 'Space Mono',monospace;color:var(--mint);min-width:3ch}
+.bar{height:10px;border:1px solid var(--cream);border-radius:9px;margin-top:16px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--mint)}
+.quotes,.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px;margin-top:28px}
+.quote{font:700 1.15rem/1.35 'Syne',sans-serif}
+/* gallery */
+.li-banner{height:90px;margin:-26px -26px 0;border-bottom:var(--line);border-radius:16px 16px 0 0;background:linear-gradient(100deg,var(--cobalt),var(--pink),var(--coral))}
+.avatar{width:84px;height:84px;border-radius:50%;border:var(--line);background:var(--butter);display:grid;place-items:center;margin:-42px 0 12px;font:800 1.5rem 'Syne',sans-serif}
+#resume{margin-top:36px}
+.tabs{margin:18px 0}
+.tabs .btn[aria-pressed="true"]{background:var(--ink);color:var(--cream)}
+.rh{font-size:1rem;text-transform:uppercase;letter-spacing:.08em;border-bottom:var(--line);padding-bottom:4px;margin:24px 0 12px}
+.job{margin-bottom:16px}
+.job header{display:flex;justify-content:space-between;gap:4px 16px;flex-wrap:wrap}
+.job header span{font:400 .75rem 'Space Mono',monospace}
+.job ul{padding-left:20px;font-size:.93rem}
+.contact-line{font-size:.88rem;overflow-wrap:anywhere}
+/* reflections */
+details.card{margin-bottom:22px;border-top:12px solid var(--coral)}
+details.c2{border-top-color:var(--cobalt)}details.c3{border-top-color:var(--mint)}details.c4{border-top-color:var(--pink)}
+summary{cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary h3::after{content:" +";color:var(--coral)}
+details[open] summary h3::after{content:" −"}
+details p,details ol,details h4{margin-top:14px}
+details ol{padding-left:22px}
+.scores{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:16px}
+.score{border:var(--line);border-radius:12px;padding:16px;background:var(--cream);font-size:.88rem}
+.score strong{display:block;font:700 1.8rem 'Space Mono',monospace}
+.meter{height:12px;border:var(--line);border-radius:9px;overflow:hidden;margin:6px 0 10px;background:#fff}
+.meter i{display:block;height:100%;background:var(--coral)}
+/* dj */
+.dj{background:var(--butter)}
+.deck{display:flex;flex-wrap:wrap;gap:30px;align-items:center;justify-content:center}
+.vinyl{width:230px;height:230px;border:0;border-radius:50%;cursor:pointer;background:radial-gradient(circle,var(--coral) 0 22%,transparent 23%),conic-gradient(from 20deg,transparent 0 40deg,rgba(255,255,255,.2) 60deg,transparent 80deg 220deg,rgba(255,255,255,.2) 240deg,transparent 260deg),repeating-radial-gradient(circle,#111 0 3px,#333 4px 5px);color:var(--ink);font:700 .7rem 'Space Mono',monospace;animation:spin 3s linear infinite paused}
+.playing .vinyl{animation-play-state:running}
+.eq{display:flex;gap:5px;align-items:flex-end;height:70px;margin:16px 0}
+.eq i{width:9px;height:12px;background:var(--cobalt);border:1px solid var(--ink)}
+.playing .eq i{animation:eq .8s ease-in-out infinite alternate}
+.eq i:nth-child(3n){background:var(--pink);animation-delay:-.5s!important}.eq i:nth-child(3n+1){animation-delay:-.2s!important}
+@keyframes eq{to{height:68px}}
+iframe{width:100%;border:0;border-radius:12px;margin-top:24px}
+footer{text-align:center;padding:40px 18px;border-top:var(--line);background:var(--ink);color:var(--cream)}
+#vip{position:fixed;inset:0;z-index:50;background:rgba(30,27,24,.8);display:none;place-items:center;padding:20px;text-align:center}
+#vip.show{display:grid}
+#vip .card{max-width:420px;background:var(--butter);animation:thud .5s}
+#confetti i{position:fixed;top:-20px;width:10px;height:16px;z-index:60;pointer-events:none;animation:fall 3s linear forwards}
+@keyframes fall{to{transform:translateY(105vh) rotate(720deg)}}
+#badge{display:none}#badge.show{display:inline-block}
+@media(max-width:720px){nav{top:70px}.pass{grid-template-columns:1fr}.stub{border-left:0;border-top:3px dashed var(--ink)}.star{display:none}nav{justify-content:flex-start}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media print{
+ @page{margin:.5in}
+ html,body{background:#fff;color:#000;font-size:10.5pt;line-height:1.4;overflow:visible}
+ .tracker,nav,.btn,.stamp,.tabs,.star,iframe,.vinyl,.eq,.bar,#vip,#confetti,footer,.li-banner{display:none!important}
+ *{box-shadow:none!important;text-shadow:none!important;animation:none!important;transform:none!important}
+ section{padding:12px 0}
+ .card,.booth{background:#fff!important;color:#000!important;border:1px solid #999}
+ .pass{display:block}.stub{display:none}
+ .job,.score{break-inside:avoid}
+ .job[hidden]{display:block!important}
+ /* resume-only mode */
+ body.resume-only main section:not(#gallery),body.resume-only #gallery>.wrap>:not(#resume){display:none!important}
+ body.resume-only section,body.resume-only .wrap{padding:0;margin:0;max-width:none}
+ body.resume-only #resume{border:0;padding:0;margin:0;font-size:10pt}
+ body.resume-only .contact-line{text-align:center}
+ body.resume-only #resume h2{text-align:center;font-size:18pt;margin:0}
+ body.resume-only .rh{margin:10px 0 6px;font-size:11pt}
+ body.resume-only .job{margin-bottom:7px}
+ body.resume-only .job ul{font-size:9.5pt}
+}
+</style>
+</head>
+<body>
+
+<div class="tracker" role="status">
+  <span>PASSPORT STAMP TRACKER</span>
+  <span class="dots" aria-hidden="true"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span></span>
+  <span id="count">0/5 stamped</span>
+  <span id="badge" class="tag mint" style="margin:0;color:var(--ink)">★ VIP PORTFOLIO COMPLETE</span>
+</div>
+
+<nav aria-label="Stations">
+  <a href="#checkin">Check-In</a><a href="#pitch">01 Pitch</a><a href="#gallery">02 Gallery</a><a href="#lounge">03 Lounge</a><a href="#dj">04 DJ Booth</a><a href="#departure">05 Departures</a>
+</nav>
+
+<main>
+<section id="checkin" class="hero">
+ <div class="wrap" style="position:relative">
+  <svg class="star" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 3l11 28 30 2-23 19 8 30-26-17-26 17 8-30L9 33l30-2z" fill="#E63980" stroke="#1E1B18" stroke-width="4"/></svg>
+  <p class="kicker">Check-In Desk · VIP All-Access Pass</p>
+  <h2>Passport to Brand Experiences</h2>
+  <div class="card pass tilt">
+   <div class="pass-main">
+    <div class="pass-head"><span>EXPERIENTIAL MARKETING VIP EVENT PASS</span><span>NO. MJPC-2029</span></div>
+    <p class="kicker">Passenger / Creator</p>
+    <h1>MARIA JOSE PADILLA CANTILLO</h1>
+    <div class="fields">
+     <div><small>Route</small><b>TAMPA (TPA) ✈ FLORENCE (FLR) ✈ GLOBAL BRAND CAMPAIGNS</b></div>
+     <div><small>Focus</small><b>EXPERIENTIAL MARKETING • POP-UP ACTIVATIONS • BRAND STRATEGY</b></div>
+     <div><small>Home base</small><b>The University of Tampa · B.S. International Business &amp; Marketing · AI Minor · Class of 2029</b></div>
+    </div>
+    <div class="row">
+     <a class="btn coral" href="#pitch">Enter Pop-Up Activation ↓</a>
+     <button class="btn" type="button" data-print>Download/Print Resume</button>
+     <a class="btn cobalt" href="https://www.linkedin.com/in/mariajosepadillac" target="_blank" rel="noopener">Connect on LinkedIn</a>
+    </div>
+   </div>
+   <div class="stub">
+    <div class="pins">
+     <span><svg width="34" height="44" viewBox="0 0 34 44" aria-hidden="true"><path d="M17 2C8 2 2 9 2 17c0 11 15 25 15 25s15-14 15-25C32 9 26 2 17 2z" fill="#FF5A36" stroke="#1E1B18" stroke-width="3"/><circle cx="17" cy="17" r="5" fill="#FFF9F0"/></svg>TAMPA</span>
+     <span><svg width="34" height="44" viewBox="0 0 34 44" aria-hidden="true"><path d="M17 2C8 2 2 9 2 17c0 11 15 25 15 25s15-14 15-25C32 9 26 2 17 2z" fill="#06D6A0" stroke="#1E1B18" stroke-width="3"/><circle cx="17" cy="17" r="5" fill="#FFF9F0"/></svg>FLORENCE</span>
+    </div>
+    <p class="mono"><b>GATE: BRAND<br>BOOTHS: 01–05<br>SEAT: VIP</b></p>
+    <div class="barcode" aria-hidden="true"></div>
+    <p class="mono" style="font-size:.7rem">Collect all 5 stamps</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="pitch" data-station>
+ <div class="wrap">
+  <p class="kicker">Station 01</p><h2>The Pitch Booth</h2>
+  <div class="card booth">
+   <p class="tag" style="color:var(--ink)">REVISED ELEVATOR PITCH</p>
+   <blockquote>“Hi, I’m Maria Jose Padilla Cantillo, an International Business and Marketing student at The University of Tampa with a minor in Artificial Intelligence, focused on experiential brand marketing, pop-up activations, and live consumer campaigns. Right now, I bridge high-touch guest experience with data-driven strategy across my roles—hosting VIP members at The Arts Club at The Tampa EDITION, representing brand identity on the floor at Abercrombie &amp; Fitch, and running multi-channel campaigns and Python analytics at Disciplined Minds Tutoring. With bilingual fluency in English and Spanish and upcoming Spring 2027 study abroad coursework in Florence, Italy, I love turning physical spaces and cultural moments into unforgettable brand stories that drive measurable loyalty.”</blockquote>
+   <div class="row"><span class="time" id="time">30</span><button class="btn mint" id="timer" type="button">▶ Read / Pitch Timer (30s)</button><span class="mono" id="timemsg" aria-live="polite">Read along and beat the clock.</span></div>
+   <div class="bar"><i id="fill"></i></div>
+  </div>
+  <div class="quotes">
+   <p class="card tilt butter quote">“High-touch guest experience meets data-driven strategy.”</p>
+   <p class="card tilt mint quote">“Bilingual, and headed to Florence in Spring 2027.”</p>
+   <p class="card tilt coral quote">“Physical spaces into unforgettable brand stories.”</p>
+  </div>
+  <button class="stamp" type="button">Click to stamp<br>Booth 01</button>
+ </div>
+</section>
+
+<section id="gallery" data-station>
+ <div class="wrap">
+  <p class="kicker">Station 02</p><h2>The Artifact Gallery</h2>
+  <div class="card tilt">
+   <div class="li-banner"></div>
+   <div class="avatar" aria-hidden="true">MJ</div>
+   <p class="kicker">Side A · LinkedIn Showcase</p>
+   <h3>Maria Jose Padilla Cantillo</h3>
+   <p>International Business &amp; Marketing Student @ UTampa | AI Minor | Experiential Brand Marketing, Live Events &amp; Data Analytics | Hostess @ The Tampa EDITION</p>
+   <p style="margin:14px 0"><span class="tag">Tampa, FL</span><span class="tag mint">English + Spanish</span><span class="tag">Florence · Spring 2027</span><span class="tag mint">Python Analytics</span><span class="tag">Live Events</span></p>
+   <a class="btn cobalt" href="https://www.linkedin.com/in/mariajosepadillac" target="_blank" rel="noopener">View My LinkedIn Profile →</a>
+  </div>
+
+  <div class="card" id="resume">
+   <p class="kicker tabs">Side B · Resume Lookbook</p>
+   <h2 style="font-size:1.7rem;margin-bottom:6px">Maria Jose Padilla Cantillo</h2>
+   <p class="contact-line">Tampa, FL | (469) 473-6329 | <a href="mailto:mariajosepadilla.3@gmail.com">mariajosepadilla.3@gmail.com</a> | <a href="https://www.linkedin.com/in/mariajosepadillac">linkedin.com/in/mariajosepadillac</a></p>
+   <div class="row tabs" role="group" aria-label="Filter experience">
+    <button class="btn" type="button" data-filter="all" aria-pressed="true">All Experience</button>
+    <button class="btn" type="button" data-filter="mkt" aria-pressed="false">Marketing &amp; Analytics</button>
+    <button class="btn" type="button" data-filter="hosp" aria-pressed="false">Luxury Hospitality &amp; Brand Ambassadorship</button>
+    <button class="btn coral" type="button" data-print>Clean Print / Save as PDF</button>
+   </div>
+
+   <h3 class="rh">Education</h3>
+   <div class="job"><header><b>University of Tampa</b><span>Tampa, FL | Expected May 2029</span></header>
+    <ul><li>B.S. in International Business &amp; Marketing; Minor: Artificial Intelligence; GPA: 3.6/4.0</li><li>Study Abroad: FUA - Florence University of the Arts (Spring 2027)</li></ul></div>
+   <div class="job"><header><b>Plano West Senior High School</b><span>Plano, TX | May 2025</span></header>
+    <ul><li>High School Diploma with Honors; GPA: 3.8/4.0; Spanish Honor Society</li></ul></div>
+
+   <h3 class="rh">Experience</h3>
+   <div class="job" data-cat="hosp"><header><div><b>The Arts Club at The Tampa EDITION</b> · <em>Hostess</em></div><span>Tampa, FL | Sept 2026 – Present</span></header><ul>
+    <li>Welcome and host high-profile members in a luxury social club environment</li><li>Curate seating arrangements, manage member preferences, and oversee lounge flow</li><li>Coordinate reservations and private event inquiries with discretion</li><li>Partner with concierge, dining, and bar teams to uphold brand ambiance</li><li>Anticipate guest needs to reinforce member loyalty</li></ul></div>
+   <div class="job" data-cat="hosp"><header><div><b>Abercrombie &amp; Fitch</b> · <em>Brand Representative</em></div><span>Tampa, FL | May 2026 – Present</span></header><ul>
+    <li>Deliver personalized, inclusive customer service to elevate brand presence</li><li>Maintain rigorous visual merchandising standards and floor representation during high-volume periods</li><li>Execute POS transactions and omnichannel order fulfillment with precision</li></ul></div>
+   <div class="job" data-cat="mkt"><header><div><b>Disciplined Minds Tutoring</b> · <em>Marketing Coordinator &amp; Data Analyst</em></div><span>Tampa, FL | Apr 2026 – Present</span></header><ul>
+    <li>Develop and execute multi-channel digital outreach and local marketing campaigns in Tampa Bay</li><li>Utilize generative AI tools, Python analytics, and market data to evaluate consumer trends and shape brand positioning</li><li>Track campaign KPIs and client acquisition metrics to optimize marketing ROI</li><li>Build interactive analytics dashboards</li></ul></div>
+   <div class="job" data-cat="hosp"><header><div><b>Texas de Brazil</b> · <em>Host</em></div><span>Tampa, FL | May 2026 – Sept 2026</span></header><ul>
+    <li>Served as primary face of the brand, welcoming high volumes of upscale guests</li><li>Designed daily dining room floor plans and managed table rotation systems</li><li>Administered online orders and reservations</li></ul></div>
+   <div class="job" data-cat="mkt"><header><div><b>Assurant Inc.</b> · <em>Technical Trainer</em></div><span>Irving, TX | Aug 2025 – Jan 2026</span></header><ul>
+    <li>Designed technical training curricula using the ADDIE model</li><li>Applied LEAN methodologies to evaluate performance data and quality control</li><li>Managed LMS compliance reporting</li></ul></div>
+   <div class="job" data-cat="hosp"><header><div><b>Brasão Brazilian Steakhouse</b> · <em>Brand Ambassador / Host</em></div><span>Plano, TX | Apr 2025 – Jul 2025</span></header><ul>
+    <li>Delivered an elevated “Everyday Luxury” guest experience</li><li>Oversaw floor flow, seat allocation, and visual dining standards</li></ul></div>
+
+   <h3 class="rh">Previous Foundation Roles</h3>
+   <div class="job" data-cat="hosp"><header><div><b>Grimaldi’s Pizzeria</b> · <em>Host</em></div><span>Dec 2024 – Mar 2025</span></header></div>
+   <div class="job" data-cat="mkt"><header><div><b>Prestonwood Baptist Church</b> · <em>Live Stream Producer</em></div><span>Dec 2023 – Jun 2025</span></header><ul><li>Multi-camera switching and live event visual production</li></ul></div>
+   <div class="job" data-cat="mkt hosp"><header><div><b>Angelika Film Center &amp; Cafe</b> · <em>Cashier / Event Host</em></div><span>Oct 2023 – Dec 2023</span></header><ul><li>Special event admission and on-site promotional marketing</li></ul></div>
+   <div class="job" data-cat="hosp"><header><div><b>The Yellow Chilli</b> · <em>Server</em></div><span>May 2023 – Aug 2023</span></header></div>
+   <div class="job" data-cat="hosp"><header><div><b>Fogo de Chão</b> · <em>Busser</em></div><span>Sept 2022 – Dec 2022</span></header></div>
+
+   <h3 class="rh">Skills &amp; Languages</h3>
+   <p><b>Skills:</b> Python Analytics, AI Prompt Engineering, Live Broadcast Switching, Video Production, Microsoft Office Specialist (Excel, Word, PowerPoint), Google Workspace, Multi-Channel Digital Campaigns, Consumer Trend Analysis, Visual Merchandising, Luxury Clienteling, LMS, ADDIE Model, LEAN Quality Control</p>
+   <p><b>Languages:</b> English (Fluent), Spanish (Native/Bilingual)</p>
+  </div>
+  <button class="stamp" type="button">Click to stamp<br>Booth 02</button>
+ </div>
+</section>
+
+<section id="lounge" data-station>
+ <div class="wrap">
+  <p class="kicker">Station 03 · Spartan Ready® Competencies</p><h2>The Reflection Lounge</h2>
+
+  <details class="card" open>
+   <summary><span class="tag">Communication</span><span class="tag">Career &amp; Self-Development</span><p class="kicker">Question 1 · Self-Discovery &amp; Career Path</p><h3>Finding my sweet spot</h3></summary>
+   <p>I have discovered that my sweet spot in marketing isn’t behind-the-scenes social media posting. It is experiential marketing, live pop-up activations, and brand storytelling: the work where people can walk into a brand, look around, and feel something.</p>
+   <p>Hospitality and retail taught me this. At Brasão and now at The Arts Club at The Tampa EDITION, I have seen how a greeting, a seating choice, or the flow of a room shapes what a guest remembers. At Abercrombie &amp; Fitch, visual merchandising and floor representation show me that a brand speaks before anyone says a word. The strongest impressions happen where ambiance, visual design, and human connection collide.</p>
+   <p>My International Business major helps me think about how an experience travels across cultures and markets, and my AI minor pushes me to ask what the data says about it. Together, they let me aim for experiences that are emotionally memorable and backed by evidence.</p>
+  </details>
+
+  <details class="card c2">
+   <summary><span class="tag">Professionalism</span><span class="tag">Technology</span><p class="kicker">Question 2 · Skills Acquired</p><h3>Turning many roles into one story</h3></summary>
+   <p>The biggest skill I gained in this course is translation. My experience spans frontline hospitality, retail, and technical training, which can look unrelated on paper. Building a Harvard-format resume and revising my LinkedIn profile taught me to connect those roles into one results-driven story about how people experience a brand.</p>
+   <p>I also crafted a focused 30-second elevator pitch, which made me decide what matters most: who I am, what I do now, and where I am going. And I learned to present Python analytics, visual merchandising, live event production, and VIP clienteling as skills that work together. Analytics helps me understand an audience, merchandising and production help me build the moment, and clienteling helps me keep the relationship.</p>
+   <p>This matters as I prepare to compete for corporate brand marketing internships. Recruiters move quickly, so I need to show clearly and professionally why my background fits the role.</p>
+  </details>
+
+  <details class="card c3">
+   <summary><span class="tag">Critical Thinking</span><span class="tag">Equity &amp; Inclusion / Global Fluency</span><span class="tag">Leadership</span><p class="kicker">Question 3 · Beyond Graduation</p><h3>My three-stop roadmap</h3></summary>
+   <p>I see career readiness as something I will keep building, in college and after it.</p>
+   <ol>
+    <li><b>Global &amp; Intercultural Fluency:</b> During my Spring 2027 semester at Florence University of the Arts, I want to observe how brands, spaces, and hospitality work in another culture, and to question my own assumptions about what makes people feel welcome and included.</li>
+    <li><b>Technology &amp; Critical Thinking:</b> I will keep integrating AI and consumer analytics into campaign strategy, setting clear KPIs before a campaign starts and checking AI-generated insights instead of accepting them at face value.</li>
+    <li><b>Leadership:</b> I will pursue corporate brand marketing internships and leadership opportunities in event and experiential production, so I can practice owning timelines, teams, and the guest journey.</li>
+   </ol>
+   <p>My goal is to enter the workforce ready to lead multi-market brand activations that feel local to each audience and consistent with the brand.</p>
+  </details>
+
+  <details class="card c4">
+   <summary><span class="tag">Professionalism</span><span class="tag">Career &amp; Self-Development</span><p class="kicker">Question 4 · Quinncia Mock Interview &amp; Resume Review</p><h3>What the scoreboard taught me</h3></summary>
+   <div class="scores">
+    <div class="score">AUDIO<strong>7 / 20</strong><div class="meter"><i style="width:35%"></i></div>Flag: Rate of speech was a bit slow. Pace answers briskly to cover all experiences and skills.</div>
+    <div class="score">VIDEO<strong>6 / 10</strong><div class="meter"><i style="width:60%"></i></div>Solid baseline presence, with room to build greater camera comfort and natural energy.</div>
+    <div class="score">CONTENT<strong>30 / 70</strong><div class="meter"><i style="width:43%"></i></div>Strength: Solid foundation; current focus and future goals presented clearly.</div>
+   </div>
+   <h4>(a) The feedback I received</h4>
+   <p>My speaking pace was slow, and my on-camera comfort and energy can grow. For content, I was advised to:</p>
+   <ol><li>Weave in past experiences and academic background to show how my journey began</li><li>Highlight soft skills like communication and adaptability with concrete collaboration examples</li><li>Mention more hard and technical skills to show industry breadth</li><li>Tighten structure and clarity for smooth delivery</li></ol>
+   <h4>(b) What I did well, and how I will use it</h4>
+   <p>I clearly articulated my current focus and my future brand marketing goals, and I stayed composed and professional. I will use that clarity as my anchor in networking conversations and live pitches: state where I am headed, then support it with an example and ask a thoughtful question.</p>
+   <h4>(c) My action steps</h4>
+   <ol><li>Practice timed 60-to-90-second STAR stories (Situation, Task, Action, Result) to pick up my pace</li><li>Open answers with my academic and hospitality origin story</li><li>Name technical tools (Python, KPI tracking, visual merchandising) alongside soft skills</li><li>Record practice runs on camera to build energy and comfort</li></ol>
+   <p>These scores are a starting line. They show me exactly what to rehearse before an interview that counts.</p>
+  </details>
+  <button class="stamp" type="button">Click to stamp<br>Booth 03</button>
+ </div>
+</section>
+
+<section id="dj" data-station>
+ <div class="wrap">
+  <p class="kicker">Station 04 · Question 5</p><h2>The DJ Booth</h2>
+  <div class="card dj" id="player">
+   <div class="deck">
+    <button class="vinyl" id="vinyl" type="button" aria-pressed="false" aria-label="Spin the record">SPIN</button>
+    <div style="flex:1;min-width:240px">
+     <p class="kicker">My interview walk-up song</p>
+     <h3 style="font-size:2rem">“Midnight Sun”</h3>
+     <p class="mono">Zara Larsson</p>
+     <div class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+     <p class="mono" style="font-size:.75rem">Tap the record to spin it. Press play below to listen.</p>
+    </div>
+   </div>
+   <iframe title="Spotify player: Midnight Sun by Zara Larsson" src="https://open.spotify.com/embed/track/1qRV1dKLOfH1s00b9J2LUQ" height="152" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+   <p><a class="mono" href="https://open.spotify.com/track/1qRV1dKLOfH1s00b9J2LUQ" target="_blank" rel="noopener">Open in Spotify ↗</a></p>
+   <h3 style="margin-top:20px">Why this track?</h3>
+   <p>“Midnight Sun” is my ultimate interview walk-up song because it captures warm, magnetic energy, effortless confidence, and golden-hour momentum. Just like a great experiential pop-up activation, it sets an unmistakable mood the second you walk into the room: calm, vibrant, memorable, and ready to light up the space without forcing it. That is the presence I want to bring to an interview.</p>
+  </div>
+  <button class="stamp" type="button">Click to stamp<br>Booth 04</button>
+ </div>
+</section>
+
+<section id="departure" data-station>
+ <div class="wrap">
+  <p class="kicker">Station 05</p><h2>The Departure Lounge</h2>
+  <div class="card cobalt">
+   <h3>Next destination: your brand team.</h3>
+   <p style="margin:12px 0 20px">I am looking for brand marketing and experiential campaign opportunities where I can help turn live moments into measurable loyalty. Let’s talk.</p>
+   <div class="row">
+    <a class="btn butter" href="mailto:mariajosepadilla.3@gmail.com">Email Me</a>
+    <a class="btn" href="https://www.linkedin.com/in/mariajosepadillac" target="_blank" rel="noopener">Connect on LinkedIn</a>
+    <button class="btn mint" type="button" data-print>Print Resume</button>
+   </div>
+  </div>
+  <button class="stamp" type="button">Click to stamp<br>Booth 05</button>
+ </div>
+</section>
+</main>
+
+<footer class="mono">MARIA JOSE PADILLA CANTILLO · THE UNIVERSITY OF TAMPA · CAREER READINESS FINAL PROJECT 2026</footer>
+
+<div id="vip" role="dialog" aria-modal="true" aria-labelledby="viptitle">
+ <div class="card">
+  <p style="font-size:3rem">★</p>
+  <h2 id="viptitle" style="font-size:2rem">VIP Portfolio Complete</h2>
+  <p>All 5 stations stamped. Thank you for traveling through my brand experiences!</p>
+  <p style="margin-top:18px"><button class="btn coral" id="close" type="button">Close</button></p>
+ </div>
+</div>
+<div id="confetti" aria-hidden="true"></div>
+
+<script>
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+
+/* Passport stamps */
+const stamps = $$('.stamp'), done = new Set();
+function render() {
+  stamps.forEach((b, i) => {
+    const on = done.has(i);
+    b.classList.toggle('on', on);
+    b.setAttribute('aria-pressed', on);
+    b.innerHTML = on ? '✓ Stamped<br>Booth 0' + (i + 1) + '<br>★ TPA ★' : 'Click to stamp<br>Booth 0' + (i + 1);
+    const d = $$('.dot')[i]; d.classList.toggle('on', on); d.textContent = on ? '★' : '';
+  });
+  $('#count').textContent = done.size + '/5 stamped';
+  $('#badge').classList.toggle('show', done.size === 5);
+}
+function celebrate() {
+  $('#vip').classList.add('show'); $('#close').focus();
+  const colors = ['#FF5A36','#1D4ED8','#FFD166','#E63980','#06D6A0'];
+  for (let i = 0; i < 70; i++) {
+    const c = document.createElement('i');
+    c.style.cssText = `left:${Math.random()*100}vw;background:${colors[i%5]};animation-delay:${Math.random()}s`;
+    $('#confetti').appendChild(c);
+    setTimeout(() => c.remove(), 4200);
+  }
+}
+stamps.forEach((b, i) => b.addEventListener('click', () => {
+  if (done.has(i)) return;
+  done.add(i); render();
+  if (done.size === 5) celebrate();
+}));
+const closeVip = () => $('#vip').classList.remove('show');
+$('#close').addEventListener('click', closeVip);
+addEventListener('keydown', e => { if (e.key === 'Escape') closeVip(); });
+render();
+
+/* Pitch timer */
+let tick = null;
+function resetTimer(msg) {
+  clearInterval(tick); tick = null;
+  $('#timer').textContent = '▶ Read / Pitch Timer (30s)';
+  $('#timemsg').textContent = msg;
+}
+$('#timer').addEventListener('click', () => {
+  if (tick) return resetTimer('Stopped. Press play to restart.');
+  const start = Date.now();
+  $('#time').textContent = 30; $('#fill').style.width = '0';
+  $('#timer').textContent = '■ Stop Timer'; $('#timemsg').textContent = 'You’re on!';
+  tick = setInterval(() => {
+    const s = Math.min(30, (Date.now() - start) / 1000);
+    $('#time').textContent = Math.ceil(30 - s);
+    $('#fill').style.width = (s / 30 * 100) + '%';
+    if (s >= 30) resetTimer('Time! That’s the 30-second mark.');
+  }, 100);
+});
+
+/* Resume filters */
+$$('[data-filter]').forEach(b => b.addEventListener('click', () => {
+  const f = b.dataset.filter;
+  $$('[data-filter]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  $$('.job[data-cat]').forEach(j => j.hidden = f !== 'all' && !j.dataset.cat.split(' ').includes(f));
+}));
+
+/* Printing: buttons print the resume only; Ctrl/Cmd+P prints the whole portfolio */
+$$('[data-print]').forEach(b => b.addEventListener('click', () => {
+  document.body.classList.add('resume-only'); window.print();
+}));
+let wasClosed = [];
+addEventListener('beforeprint', () => {
+  wasClosed = $$('details:not([open])'); wasClosed.forEach(d => d.open = true);
+});
+addEventListener('afterprint', () => {
+  wasClosed.forEach(d => d.open = false); document.body.classList.remove('resume-only');
+});
+
+/* Vinyl */
+$('#vinyl').addEventListener('click', () => {
+  const on = $('#player').classList.toggle('playing');
+  $('#vinyl').setAttribute('aria-pressed', on);
+  $('#vinyl').textContent = on ? 'PAUSE' : 'SPIN';
+});
+</script>
+</body>
+</html>
